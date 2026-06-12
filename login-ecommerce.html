@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Login | AXC GLOBAL PTY LTD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./login.css" />
+  </head>
+  <body>
+    <div class="login-shell">
+      <header class="login-header">
+        <a class="brand" href="./index.html">
+          <img class="brand-logo" src="./axc-logo.svg" alt="AXC GLOBAL" />
+          <span>
+            <strong>AXC GLOBAL PTY LTD</strong>
+            <small data-i18n="brandSub">悉尼物流与海外仓</small>
+          </span>
+        </a>
+        <div class="login-tools">
+          <button class="language-toggle" type="button" aria-label="Switch language">EN</button>
+          <a class="back-link" href="./index.html" data-i18n="backHome">返回首页</a>
+        </div>
+      </header>
+      <main class="login-main">
+        <section class="login-copy">
+          <p class="eyebrow" data-i18n="ecommerceEyebrow">E-Commerce Portal</p>
+          <h1 data-i18n="ecommerceTitle">电商客户登录</h1>
+          <p data-i18n="ecommerceCopy">用于管理订单、FBA 任务、包裹状态、退货处理和库存同步。</p>
+        </section>
+        <section class="login-card">
+          <h2 data-i18n="ecommerceFormTitle">电商客户入口</h2>
+          <p data-i18n="ecommerceFormCopy">请输入你的电商履约账号信息。</p>
+          <form class="login-form">
+            <label>
+              <span data-i18n="username">用户名 / 邮箱</span>
+              <input type="text" autocomplete="username" data-i18n-placeholder="usernamePlaceholder" placeholder="请输入用户名或邮箱" />
+            </label>
+            <label>
+              <span data-i18n="password">密码</span>
+              <input type="password" autocomplete="current-password" data-i18n-placeholder="passwordPlaceholder" placeholder="请输入密码" />
+            </label>
+            <button type="submit" data-i18n="login">登录</button>
+          </form>
+          <div class="login-help">
+            <a href="#forgot" data-i18n="forgot">忘记密码？</a>
+            <a href="./index.html#contact" data-i18n="support">联系支持</a>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="./login.js"></script>
+  </body>
+</html>

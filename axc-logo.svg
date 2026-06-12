@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230" role="img" aria-labelledby="title desc">
+  <title id="title">AXC GLOBAL</title>
+  <desc id="desc">AXC GLOBAL logo in deep blue with an orange logistics motion line.</desc>
+  <g fill="#07375d">
+    <path d="M32 128 88 24h53l55 104h-47l-9-20H88l-9 20H32Zm72-56h21l-11-25-10 25Z"/>
+    <path d="M176 128 239 75 181 24h56l31 28 31-28h56l-59 51 64 53h-58l-34-30-34 30h-58Z"/>
+    <path d="M360 76c0-34 31-57 79-57 38 0 65 13 78 36l-39 19c-7-13-20-20-39-20-24 0-39 9-39 22s15 22 39 22c19 0 32-7 40-20l39 19c-14 23-41 36-79 36-48 0-79-23-79-57Z"/>
+  </g>
+  <path d="M22 118C146 82 311 62 505 58 337 77 179 106 55 148l15-29-48-1Z" fill="#d9471f"/>
+  <text x="56" y="196" fill="#07375d" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="8">GLOBAL</text>
+</svg>
